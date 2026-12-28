@@ -15,7 +15,7 @@
  <h4>Contact</h4>
  <p>📧 <strong>Email</strong>: hziny722@naver.com</p>
  <p>📚 <strong>blog</strong>: https://zinny-22.tistory.com</p>
- <p>🍒 <strong>resume</strong>: <a href="https://zinnys-.notion.site/598d207b671c4341b8be1f8a434b3b63">ziny's resume</a></p>
+ <!-- <p>🍒 <strong>portfolio</strong>: <a href="https://zinnys-.notion.site/598d207b671c4341b8be1f8a434b3b63">ziny's resume</a></p> -->
 </div>
 
 <br/>
